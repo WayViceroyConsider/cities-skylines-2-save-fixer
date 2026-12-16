@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://wayviceroyconsider.github.io/cities-skylines-2-save-fixer/sitemap.xml
